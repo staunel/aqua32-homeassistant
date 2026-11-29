@@ -1,3 +1,8 @@
+## 0.16.1
+
+- Extinction progressive et retour au planning des rampes forcées depuis le tableau de bord ou les commandes d’éclairage, avec firmware S3 compatible.
+- Mettre à jour l’application depuis Home Assistant et recharger le tableau de bord. Aucune migration de données.
+
 ## 0.16.0
 
 - Depuis « À réaliser », marquer un entretien réalisé ou acquitter son échéance. L’acquittement conserve la récurrence.
