@@ -1,3 +1,9 @@
+## 0.16.0
+
+- Depuis « À réaliser », marquer un entretien réalisé ou acquitter son échéance. L’acquittement conserve la récurrence.
+- Consulter les décisions horodatées dans « Historique des entretiens ».
+- Après installation depuis Home Assistant, recharger le tableau de bord. Les données et réglages existants sont conservés sans migration.
+
 ## 0.15.0
 
 - Composition paramétrable des engrais liquides et préréglage Tropica Specialised Nutrition.
