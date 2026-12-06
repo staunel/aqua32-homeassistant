@@ -1,3 +1,9 @@
+## 0.16.2
+
+- Maintenance technique : adaptation de la référence GitHub utilisée par les sources Atlas au compte staunel.
+- Documentation des dépôts actifs et diagnostics de la chaîne de publication privée AMD64 et ARM64.
+- Aucune nouvelle fonctionnalité ni migration des données prévue.
+
 ## 0.16.1
 
 - Extinction progressive et retour au planning des rampes forcées depuis le tableau de bord ou les commandes d’éclairage, avec firmware S3 compatible.
