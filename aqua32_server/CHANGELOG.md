@@ -1,3 +1,8 @@
+## 0.16.3
+
+- Correction du diagnostic des connexions : suppression de la référence SD obsolète, suivi des neuf contrôles et affichage des échecs.
+- Ajout d'un test JavaScript de non-régression et attente explicite du module AquaWorkspace dans le test Chromium.
+
 ## 0.16.2
 
 - Maintenance technique : adaptation de la référence GitHub utilisée par les sources Atlas au compte staunel.
