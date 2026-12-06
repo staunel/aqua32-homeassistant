@@ -41,4 +41,4 @@ schema:
   esp_certificate_sha256: str
   esp_journal_password: password
   lcd_trends_enabled: bool
-image: ghcr.io/emploialertes-st/aqua32-server-private
+image: ghcr.io/staunel/aqua32-server-private
