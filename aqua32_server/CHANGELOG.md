@@ -1,3 +1,8 @@
+## 0.18.1
+
+- Rapports : filtrage des pics pH isolés et des estimations CO₂ supérieures à 200 mg/L, avec indication des exclusions.
+- Tracés affinés, couleurs par série, dépassements des cibles en bleu ou en rouge selon le sens.
+
 ## 0.18.0
 
 - Rapports du bac par e-mail, hebdomadaires ou manuels sur une période libre, avec aperçu, destinataires et historique.
