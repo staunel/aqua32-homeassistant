@@ -1,3 +1,9 @@
+## 0.17.0
+
+- Journal du bac avec chronologie, recherche, filtres, édition et pièces jointes de la bibliothèque.
+- Les entrées sont sauvegardées dans SQLite. Retirer une entrée conserve ses fichiers dans la bibliothèque.
+- Après mise à jour, recharger l’interface. Les données existantes sont conservées.
+
 ## 0.16.3
 
 - Correction du diagnostic des connexions : suppression de la référence SD obsolète, suivi des neuf contrôles et affichage des échecs.
