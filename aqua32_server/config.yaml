@@ -1,5 +1,5 @@
 name: Aqua32 Server
-version: 0.17.0
+version: 0.18.0
 slug: aqua32_server
 description: Suivi de l'aquarium et import vérifié des analyses dans SQLite
 arch:
@@ -27,6 +27,12 @@ options:
   esp_certificate_sha256: ''
   esp_journal_password: ''
   lcd_trends_enabled: true
+  report_smtp_host: ''
+  report_smtp_port: 587
+  report_smtp_implicit_tls: false
+  report_smtp_user: ''
+  report_smtp_password: ''
+  report_smtp_from: ''
 schema:
   mqtt_host: str
   mqtt_port: port
@@ -41,4 +47,10 @@ schema:
   esp_certificate_sha256: str
   esp_journal_password: password
   lcd_trends_enabled: bool
+  report_smtp_host: str
+  report_smtp_port: port
+  report_smtp_implicit_tls: bool
+  report_smtp_user: str
+  report_smtp_password: password
+  report_smtp_from: str
 image: ghcr.io/staunel/aqua32-server-private

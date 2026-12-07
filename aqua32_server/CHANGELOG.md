@@ -1,3 +1,9 @@
+## 0.18.0
+
+- Rapports du bac par e-mail, hebdomadaires ou manuels sur une période libre, avec aperçu, destinataires et historique.
+- Cibles, courbes avec lignes minimum et maximum, journal et pièces liées, consommables et coût électrique connu.
+- Configurez le SMTP dans les options Home Assistant. L’envoi automatique est désactivé par défaut. Les données existantes sont conservées.
+
 ## 0.17.0
 
 - Journal du bac avec chronologie, recherche, filtres, édition et pièces jointes de la bibliothèque.
