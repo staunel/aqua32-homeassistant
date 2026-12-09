@@ -1,3 +1,7 @@
+## 0.18.3
+
+- Diagnostics : distinction entre le journal local, la connexion MQTT du serveur, la lecture directe d’InfluxDB et la vérification séparée de la chaîne complète de télémétrie.
+
 ## 0.18.2
 
 - Historique SQLite des redémarrages ESP32 observés dans Diagnostics, avec leur cause lorsqu’elle est fournie.
