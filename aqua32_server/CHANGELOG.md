@@ -1,3 +1,7 @@
+## 0.18.4
+
+- Diagnostics : les redémarrages observés par HTTPS et l’état hors ligne reçu par MQTT sont affichés au même endroit, avec leur source et l’heure de réception locale. Les données existantes sont conservées.
+
 ## 0.18.3
 
 - Diagnostics : distinction entre le journal local, la connexion MQTT du serveur, la lecture directe d’InfluxDB et la vérification séparée de la chaîne complète de télémétrie.
