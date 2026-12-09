@@ -1,3 +1,8 @@
+## 0.18.2
+
+- Historique SQLite des redémarrages ESP32 observés dans Diagnostics, avec leur cause lorsqu’elle est fournie.
+- Les tables sont ajoutées au démarrage et les données existantes sont conservées.
+
 ## 0.18.1
 
 - Rapports : filtrage des pics pH isolés et des estimations CO₂ supérieures à 200 mg/L, avec indication des exclusions.
