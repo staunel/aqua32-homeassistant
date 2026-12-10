@@ -1,3 +1,9 @@
+## 0.19.0
+
+- Aqua32 adopte une identité forêt et jade dans le thème Aquascaping. Les thèmes Classique et Rivière restent disponibles.
+- Bandeau photo compact et configuré dans Apparence. Affichage mobile privilégiant mesures, commandes et analyses.
+- Après mise à jour, recharger l’interface et sélectionner le thème dans Apparence. Les dispositions enregistrées sont conservées.
+
 ## 0.18.7
 
 - Tableau de bord (AQS-7) : rétablit l’application des dimensions individuelles des tuiles en édition et après enregistrement. Agrandit les poignées sur écran tactile et conserve les dispositions enregistrées.
