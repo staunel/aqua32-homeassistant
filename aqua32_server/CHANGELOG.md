@@ -1,3 +1,11 @@
+## 0.19.8
+
+- Aquascaping : bouton d’information déplacé à côté du titre Aqua32 Server dans le bandeau.
+
+## 0.19.7
+
+- Aquascaping : retour de la photo du bandeau, informations à côté de Température, tuiles de même hauteur, valeurs alignées et journal sous Commandes.
+
 ## 0.19.6
 
 - Aquascaping : valeurs à droite des mesures, interrupteur CO₂ aligné sur les curseurs et bandeau Aqua32 Server de 60 px au-dessus du menu.
