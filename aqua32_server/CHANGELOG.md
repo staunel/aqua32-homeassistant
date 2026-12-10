@@ -1,3 +1,7 @@
+## 0.19.5
+
+- Aquascaping : panneau Commandes en trois lignes, curseurs jade, pourcentages alignés et interrupteur visuel pour la sortie configurée en CO₂.
+
 ## 0.19.4
 
 - Accueil Aquascaping : mesures sur toute la largeur, analyses sans chevauchement, courbes jade et navigation adaptée aux écrans étroits.
