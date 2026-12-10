@@ -1,3 +1,7 @@
+## 0.18.5
+
+- Affiche les mesures électriques en direct de la prise Aquarium dans la page Énergie, à partir de la télémétrie MQTT de l’ESP32.
+
 ## 0.18.4
 
 - Diagnostics : les redémarrages observés par HTTPS et l’état hors ligne reçu par MQTT sont affichés au même endroit, avec leur source et l’heure de réception locale. Les données existantes sont conservées.
