@@ -1,3 +1,7 @@
+## 0.19.4
+
+- Accueil Aquascaping : mesures sur toute la largeur, analyses sans chevauchement, courbes jade et navigation adaptée aux écrans étroits.
+
 ## 0.19.3
 
 - Accueil Aquascaping : disposition Maquette dédiée, navigation et journal intégrés. La disposition personnalisée reste accessible dans Apparence.
