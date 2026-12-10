@@ -1,3 +1,7 @@
+## 0.19.6
+
+- Aquascaping : valeurs à droite des mesures, interrupteur CO₂ aligné sur les curseurs et bandeau Aqua32 Server de 60 px au-dessus du menu.
+
 ## 0.19.5
 
 - Aquascaping : panneau Commandes en trois lignes, curseurs jade, pourcentages alignés et interrupteur visuel pour la sortie configurée en CO₂.
