@@ -1,3 +1,7 @@
+## 0.18.7
+
+- Tableau de bord (AQS-7) : rétablit l’application des dimensions individuelles des tuiles en édition et après enregistrement. Agrandit les poignées sur écran tactile et conserve les dispositions enregistrées.
+
 ## 0.18.6
 
 - Énergie : suivi global de la prise Aquarium en kWh, coût estimé au tarif du profil, graphique horaire et tendance quotidienne.
