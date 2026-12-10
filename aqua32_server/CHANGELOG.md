@@ -1,3 +1,8 @@
+## 0.18.6
+
+- Énergie : suivi global de la prise Aquarium en kWh, coût estimé au tarif du profil, graphique horaire et tendance quotidienne.
+- Après mise à jour, les nouveaux relevés alimentent l’historique SQLite. Les données existantes sont conservées.
+
 ## 0.18.5
 
 - Affiche les mesures électriques en direct de la prise Aquarium dans la page Énergie, à partir de la télémétrie MQTT de l’ESP32.
