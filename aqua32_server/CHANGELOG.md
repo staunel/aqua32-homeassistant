@@ -1,3 +1,12 @@
+## 0.19.2
+
+- Accueil Aquascaping : courbes avec axes et accès aux historiques, tableau d’analyses compact, commandes en lignes et icônes de la maquette.
+
+## 0.19.1
+
+- Accueil Aquascaping rapproché de la maquette : photo d’origine, courbes compactes et groupes réorganisés dans la disposition par défaut.
+- Bandeau automatique masqué aussi sur téléphone en paysage. Préférences et thèmes existants conservés.
+
 ## 0.19.0
 
 - Aqua32 adopte une identité forêt et jade dans le thème Aquascaping. Les thèmes Classique et Rivière restent disponibles.
