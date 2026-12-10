@@ -1,3 +1,7 @@
+## 0.19.3
+
+- Accueil Aquascaping : disposition Maquette dédiée, navigation et journal intégrés. La disposition personnalisée reste accessible dans Apparence.
+
 ## 0.19.2
 
 - Accueil Aquascaping : courbes avec axes et accès aux historiques, tableau d’analyses compact, commandes en lignes et icônes de la maquette.
