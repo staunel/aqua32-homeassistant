@@ -1,3 +1,11 @@
+## 0.20.9
+
+- Changement d’eau : analyses sources et cibles du calcul toujours visibles, minimum de renouvellement initial à 20 %.
+
+## 0.20.8
+
+- Refonte Aquascaping de la saisie des analyses, des tests JBL, de l’historique et des statistiques par paramètre.
+
 ## 0.20.7
 
 - Refonte de la préparation des changements d’eau selon la maquette Aquascaping, avec mélange et analyse après ajouts sur la même page.
