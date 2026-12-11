@@ -1,3 +1,8 @@
+## 0.20.11
+
+- Aquascaping : tableaux, panneaux dépliants et graphiques harmonisés. Navigation Analyses et JBL simplifiée, profil du bac allégé et menu Équipement réorganisé.
+- Changements d’eau : suivi des prévisions et des contrôles sur une échelle par paramètre.
+
 ## 0.20.10
 
 - Aquascaping : largeur commune, sous-menus visibles, navigation smartphone et graphiques alignés.
