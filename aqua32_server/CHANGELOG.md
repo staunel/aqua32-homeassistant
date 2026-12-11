@@ -1,3 +1,11 @@
+## 0.20.7
+
+- Refonte de la préparation des changements d’eau selon la maquette Aquascaping, avec mélange et analyse après ajouts sur la même page.
+
+## 0.20.6
+
+- Aquascaping : tuile Électricité alignée avec les mesures directes, icône et légende sous l’histogramme.
+
 ## 0.20.5
 
 - Aquascaping : onglets JBL et éclairages rétablis, tuile électrique avec relevés horaires, flèches et repères de seuil, journal rapproché des commandes.
