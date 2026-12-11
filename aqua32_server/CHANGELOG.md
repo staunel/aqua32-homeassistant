@@ -1,3 +1,7 @@
+## 0.20.5
+
+- Aquascaping : onglets JBL et éclairages rétablis, tuile électrique avec relevés horaires, flèches et repères de seuil, journal rapproché des commandes.
+
 ## 0.20.4
 
 - Aquascaping : fiches du vivant avec liste d’espèces latérale, miniatures locales et photo d’en-tête.
