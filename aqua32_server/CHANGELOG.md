@@ -1,3 +1,7 @@
+## 0.19.9
+
+- Aquascaping : journal remonté sous Commandes, conductivité alignée, bannière de 90 px et hauteur des graphiques détaillés rétablie.
+
 ## 0.19.8
 
 - Aquascaping : bouton d’information déplacé à côté du titre Aqua32 Server dans le bandeau.
