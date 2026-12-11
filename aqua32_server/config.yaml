@@ -1,5 +1,5 @@
 name: Aqua32 Server
-version: 0.19.9
+version: 0.20.1
 slug: aqua32_server
 description: Suivi de l'aquarium et import vérifié des analyses dans SQLite
 arch:
@@ -10,10 +10,24 @@ boot: auto
 init: false
 ingress: true
 ingress_port: 8099
+ports:
+  8096/tcp: null
+ports_description:
+  8096/tcp: Accès HTTPS Aqua32 sur le réseau local (facultatif)
+map:
+- type: ssl
+  read_only: true
 panel_icon: mdi:fishbowl
 panel_title: Aqua32 Server
 panel_admin: true
 options:
+  lan_enabled: false
+  lan_cidr: ''
+  lan_host: ''
+  lan_username: ''
+  lan_password: ''
+  lan_certificate: ''
+  lan_private_key: ''
   mqtt_host: core-mosquitto
   mqtt_port: 1883
   mqtt_username: ''
@@ -34,6 +48,13 @@ options:
   report_smtp_password: ''
   report_smtp_from: ''
 schema:
+  lan_enabled: bool
+  lan_cidr: str
+  lan_host: str
+  lan_username: str
+  lan_password: password
+  lan_certificate: str
+  lan_private_key: str
   mqtt_host: str
   mqtt_port: port
   mqtt_username: str

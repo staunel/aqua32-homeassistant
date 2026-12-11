@@ -1,3 +1,11 @@
+## 0.20.1
+
+- Accès HTTPS direct et authentifié au réseau local, facultatif et indépendant du port Ingress.
+
+## 0.20.0
+
+- Aquascaping : bandeau et navigation partagés, boutons jade et forêt, et alternance de fonds dans les dernières analyses sans trait sous la dernière ligne.
+
 ## 0.19.9
 
 - Aquascaping : journal remonté sous Commandes, conductivité alignée, bannière de 90 px et hauteur des graphiques détaillés rétablie.
