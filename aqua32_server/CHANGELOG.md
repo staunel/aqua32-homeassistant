@@ -1,3 +1,11 @@
+## 0.20.4
+
+- Aquascaping : fiches du vivant avec liste d’espèces latérale, miniatures locales et photo d’en-tête.
+
+## 0.20.3
+
+- Aquascaping : tableaux alternés, journal en chronologie avec miniatures et historique combiné plus lisible.
+
 ## 0.20.2
 
 - Aquascaping : menu déroulant unique, rubrique active en jade et bandeau photo de hauteur responsive.
