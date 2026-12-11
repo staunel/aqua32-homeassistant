@@ -1,3 +1,8 @@
+## 0.20.10
+
+- Aquascaping : largeur commune, sous-menus visibles, navigation smartphone et graphiques alignés.
+- Électricité : historique horaire par journée et bilan min/max/total. Diagnostic distinct des trois équipements Tuya.
+
 ## 0.20.9
 
 - Changement d’eau : analyses sources et cibles du calcul toujours visibles, minimum de renouvellement initial à 20 %.
