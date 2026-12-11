@@ -1,3 +1,7 @@
+## 0.20.2
+
+- Aquascaping : menu déroulant unique, rubrique active en jade et bandeau photo de hauteur responsive.
+
 ## 0.20.1
 
 - Accès HTTPS direct et authentifié au réseau local, facultatif et indépendant du port Ingress.
