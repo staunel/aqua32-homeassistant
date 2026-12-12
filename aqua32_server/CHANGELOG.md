@@ -1,3 +1,8 @@
+## 0.20.18
+
+- Les minuteurs JBL restent visibles et acquittables pendant la navigation. La sonnerie s’active par défaut, suivie d’une annonce vocale en français avec le nom du test lorsque le navigateur le permet.
+- Les graphiques de la page Énergie affichent une infobulle au survol avec la valeur du relevé et son état.
+
 ## 0.20.17
 
 - Tableau de bord : titre À réaliser aligné à gauche, icône conservée et bloc plus compact.
