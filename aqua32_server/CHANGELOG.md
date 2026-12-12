@@ -1,3 +1,11 @@
+## 0.20.15
+
+- Tableau de bord Aquascaping : placer les tâches entre Commandes et Journal, dans la hauteur des dernières analyses.
+
+## 0.20.14
+
+- Graphiques Aquascaping : tuiles de même largeur, hauteur compacte et tracés étirés dans l’espace disponible.
+
 ## 0.20.13
 
 - Tableau de bord Aquascaping : maintenir les quatre graphiques sur une même rangée sur ordinateur.
