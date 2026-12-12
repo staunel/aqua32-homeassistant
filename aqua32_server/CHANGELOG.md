@@ -1,3 +1,8 @@
+## 0.20.16
+
+- Tableau de bord : priorité aux tâches Aujourd’hui et titres harmonisés.
+- Changements d’eau : historique en lignes dépliables avec volumes, proportions et état du contrôle.
+
 ## 0.20.15
 
 - Tableau de bord Aquascaping : placer les tâches entre Commandes et Journal, dans la hauteur des dernières analyses.
