@@ -1,3 +1,7 @@
+## 0.20.13
+
+- Tableau de bord Aquascaping : maintenir les quatre graphiques sur une même rangée sur ordinateur.
+
 ## 0.20.12
 
 - Changements d’eau : rétablir la présentation précédente de la vue Changements réalisés et son graphique multi-échelles.
