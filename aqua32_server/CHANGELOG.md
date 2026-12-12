@@ -1,3 +1,7 @@
+## 0.20.12
+
+- Changements d’eau : rétablir la présentation précédente de la vue Changements réalisés et son graphique multi-échelles.
+
 ## 0.20.11
 
 - Aquascaping : tableaux, panneaux dépliants et graphiques harmonisés. Navigation Analyses et JBL simplifiée, profil du bac allégé et menu Équipement réorganisé.
