@@ -1,3 +1,7 @@
+## 0.20.17
+
+- Tableau de bord : titre À réaliser aligné à gauche, icône conservée et bloc plus compact.
+
 ## 0.20.16
 
 - Tableau de bord : priorité aux tâches Aujourd’hui et titres harmonisés.
