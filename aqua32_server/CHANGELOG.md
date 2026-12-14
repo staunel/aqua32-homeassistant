@@ -1,3 +1,9 @@
+## 0.20.23
+
+- Dans Planning → Distributeur, consulter les stocks simulés, les cycles incertains et les lacunes de l’historique. La préparation du programme et de la calibration reste locale.
+- Dans Home Assistant → Aqua32 Server → Configuration, laisser « Activer le banc de simulation Aqua32 Feeder » désactivé sans distributeur. Pour les essais, activer ce réglage, enregistrer puis redémarrer le serveur.
+- Les minuteurs JBL et les infobulles Énergie de la 0.20.18 sont conservés. Les cycles du banc sont archivés séparément. Aucune migration des données existantes.
+
 ## 0.20.18
 
 - Les minuteurs JBL restent visibles et acquittables pendant la navigation. La sonnerie s’active par défaut, suivie d’une annonce vocale en français avec le nom du test lorsque le navigateur le permet.
