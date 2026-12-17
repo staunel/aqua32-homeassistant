@@ -1,3 +1,7 @@
+## 0.20.24
+
+- Chaque changement d’eau validé crée une entrée dans le journal du bac avec les volumes d’eau et les doses de produits confirmées. La suppression du changement retire son entrée. Les changements déjà enregistrés sont conservés sans création rétroactive d’entrée. Aucune action requise après la mise à jour.
+
 ## 0.20.23
 
 - Dans Planning → Distributeur, consulter les stocks simulés, les cycles incertains et les lacunes de l’historique. La préparation du programme et de la calibration reste locale.
