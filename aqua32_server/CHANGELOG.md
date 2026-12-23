@@ -1,3 +1,8 @@
+## 0.20.26
+
+- Les entretiens peuvent être regroupés avec le changement d’eau planifié le plus proche. L’option, désactivée par défaut, est disponible dans le planning et dans les réglages de filtration.
+- Le planning et le tableau de bord affichent la date regroupée et conservent l’échéance d’origine pour les reports. Les interventions déjà enregistrées sont conservées.
+
 ## 0.20.25
 
 - Le bouton « Modifier » d’un entretien amène au formulaire prérempli dans le planning.
