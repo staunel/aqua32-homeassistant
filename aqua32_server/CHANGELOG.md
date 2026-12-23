@@ -1,3 +1,7 @@
+## 0.20.25
+
+- Le bouton « Modifier » d’un entretien amène au formulaire prérempli dans le planning.
+
 ## 0.20.24
 
 - Chaque changement d’eau validé crée une entrée dans le journal du bac avec les volumes d’eau et les doses de produits confirmées. La suppression du changement retire son entrée. Les changements déjà enregistrés sont conservés sans création rétroactive d’entrée. Aucune action requise après la mise à jour.
