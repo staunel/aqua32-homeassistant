@@ -1,3 +1,8 @@
+## 0.20.27
+
+- Tableau de bord Aquascaping sur téléphone. Les titres et valeurs de température, pH, CO₂ et électricité sont séparés. Les graphiques et les légendes tiennent dans leurs tuiles, en portrait comme en paysage.
+- Les dispositions enregistrées dans **Organiser** sont reprises à la mise à jour.
+
 ## 0.20.26
 
 - Les entretiens peuvent être regroupés avec le changement d’eau planifié le plus proche. L’option, désactivée par défaut, est disponible dans le planning et dans les réglages de filtration.
