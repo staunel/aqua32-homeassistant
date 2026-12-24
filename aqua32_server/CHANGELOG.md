@@ -1,3 +1,7 @@
+## 0.20.28
+
+- Le bouton « Organiser » est masqué dans le tableau de bord Aquascaping sur téléphone et sur ordinateur. Les dispositions enregistrées sont conservées lors de la mise à jour.
+
 ## 0.20.27
 
 - Tableau de bord Aquascaping sur téléphone. Les titres et valeurs de température, pH, CO₂ et électricité sont séparés. Les graphiques et les légendes tiennent dans leurs tuiles, en portrait comme en paysage.
