@@ -1,3 +1,9 @@
+## 0.20.29
+
+- Le sous-menu **Produits et consommables** ouvre le catalogue, les stocks et achats, la saisie d’un ajout manuel ou le bilan. L’ajout d’un produit hors changement d’eau est accessible avec les onglets masqués.
+- La date préremplie avec les secondes peut être validée dans les formulaires d’achat et d’ajout.
+- La mise à jour reprend les produits, les mouvements de stock et l’historique des ajouts enregistrés.
+
 ## 0.20.28
 
 - Le bouton « Organiser » est masqué dans le tableau de bord Aquascaping sur téléphone et sur ordinateur. Les dispositions enregistrées sont conservées lors de la mise à jour.
