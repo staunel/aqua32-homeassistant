@@ -1,3 +1,9 @@
+## 0.20.31
+
+- Les seuils de couleur du pH enregistrés dans **Paramètres → Cibles et seuils → pH · seuils** sont inclus dans le message MQTT de tendances destiné à Aqua32-LCD (AQS-16).
+- Le LCD à partir de la version 0.31.41-lcd-dev utilise la même palette bleu/violet/rose. En l’absence de seuils valides ou en cas d’erreur de lecture SQLite, le message transmet explicitement `null` ; aucune valeur n’est inventée. Les tendances continuent à être publiées normalement.
+- Le réglage existant `lcd_trends_enabled`, le sujet, la cadence et le format des tendances sont conservés. Les anciens firmwares ignorent le nouveau champ. Aucun pilotage de matériel, aucune migration ni modification des mesures, seuils ou historiques enregistrés.
+
 ## 0.20.30
 
 - Les tarifs de référence (prix et contenance) sont centralisés dans **Produits et consommables → Stocks et achats**. Migration SQLite automatique et atomique des anciens tarifs des rapports, sans double saisie. Les tarifs déjà présents sont prioritaires en cas de conflit, et les anciens tarifs divergents sont archivés sans être appliqués.
