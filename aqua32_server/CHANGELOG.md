@@ -1,3 +1,11 @@
+## 0.20.30
+
+- Les tarifs de référence (prix et contenance) sont centralisés dans **Produits et consommables → Stocks et achats**. Migration SQLite automatique et atomique des anciens tarifs des rapports, sans double saisie. Les tarifs déjà présents sont prioritaires en cas de conflit, et les anciens tarifs divergents sont archivés sans être appliqués.
+- Bilan et rapports utilisent une valorisation commune des consommations : coût des lots en priorité, achat antérieur ou tarif de référence à titre estimatif lorsque nécessaire. Arrondi au centime par ajout réel.
+- Les stocks et achats restent distincts des tarifs de référence ; aucun mouvement ni historique enregistré n’est réécrit. Les prix de référence sont visibles et modifiables dans Stocks et achats.
+- Le bilan et l’export CSV distinguent les coûts estimés, incomplets, inconnus et explicitement nuls. Les rapports conservent leurs réglages d’envoi et le tarif électrique.
+- Aucun stock initial n’est créé à partir des prix et contenances. Conserver une sauvegarde Home Assistant d’avant la mise à jour si un retour à une version antérieure est nécessaire.
+
 ## 0.20.29
 
 - Le sous-menu **Produits et consommables** ouvre le catalogue, les stocks et achats, la saisie d’un ajout manuel ou le bilan. L’ajout d’un produit hors changement d’eau est accessible avec les onglets masqués.
