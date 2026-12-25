@@ -1,3 +1,9 @@
+## 0.20.32
+
+- Nettoyage interne AQS-14 (lot 1) : une seule page pour les deux URL d’éclairage, avec les mêmes onglets par défaut et les mêmes commandes.
+- Retrait de l’ancienne page SD C6 (déjà non routée), d’un script de réglages orphelin et de trois imports Python inutilisés. Le proxy API SD et les sources historiques vendoriées sont conservés.
+- Aucune migration, aucune modification des données, des réglages ou des contrats MQTT/InfluxDB ; aucune action utilisateur supplémentaire lors de la mise à jour.
+
 ## 0.20.31
 
 - Les seuils de couleur du pH enregistrés dans **Paramètres → Cibles et seuils → pH · seuils** sont inclus dans le message MQTT de tendances destiné à Aqua32-LCD (AQS-16).
