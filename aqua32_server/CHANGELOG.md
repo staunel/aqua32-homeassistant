@@ -1,3 +1,9 @@
+## 0.20.34
+
+- Nettoyage AQS-14 (lot 3) : suppression de règles CSS redondantes pour les rappels et le bandeau Aquascaping ; espacement de quatre pixels des tuiles centralisé et condition des valeurs de brouillon mutualisée. Thèmes, dispositions enregistrées, redimensionnement et navigation conservés.
+- Le générateur historique C6 exige une destination neuve hors du dépôt ; il ne peut plus réécrire les pages de production. Sources vendor conservées.
+- Aucune migration, aucune modification des API ou des données, aucune action utilisateur supplémentaire.
+
 ## 0.20.33
 
 - Nettoyage AQS-14 (lot 2) : retrait du téléchargement FishBase inactif et de son ancien mécanisme asynchrone. Le statut historique de job reste disponible et vaut toujours `idle` ; les API de l’atlas, la migration 0.5.1, le retrait explicite avec sauvegarde et les fiches protégées sont conservés.
