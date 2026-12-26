@@ -1,3 +1,9 @@
+## 0.20.33
+
+- Nettoyage AQS-14 (lot 2) : retrait du téléchargement FishBase inactif et de son ancien mécanisme asynchrone. Le statut historique de job reste disponible et vaut toujours `idle` ; les API de l’atlas, la migration 0.5.1, le retrait explicite avec sauvegarde et les fiches protégées sont conservés.
+- Les pages historiques analyses/import et les alias de récupération affichent la version réelle du serveur ; le tableau de bord de secours identifie la version serveur et non celle du firmware.
+- Toutes les routes de récupération, les archives, l’aperçu, la comparaison et l’import transactionnel restent disponibles. Aucune nouvelle migration ou suppression de données ; aucune action utilisateur supplémentaire.
+
 ## 0.20.32
 
 - Nettoyage interne AQS-14 (lot 1) : une seule page pour les deux URL d’éclairage, avec les mêmes onglets par défaut et les mêmes commandes.
