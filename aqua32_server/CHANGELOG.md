@@ -1,3 +1,9 @@
+## 0.20.35
+
+- AQS-14 (lot 4) : suppression des doublons de destinations dans les menus Aquascaping, y compris Tableau de bord. Les liens uniques et les vues distinctes restent accessibles.
+- Les onglets de travail déjà représentés dans les menus restent dans leur bandeau, avec leurs handlers et leur visibilité configurée ; accès direct aux seuils CO₂ via Paramètres.
+- Aucun changement des API, des dispositions enregistrées ou des données ; aucune migration. Inventaire des branches sans suppression.
+
 ## 0.20.34
 
 - Nettoyage AQS-14 (lot 3) : suppression de règles CSS redondantes pour les rappels et le bandeau Aquascaping ; espacement de quatre pixels des tuiles centralisé et condition des valeurs de brouillon mutualisée. Thèmes, dispositions enregistrées, redimensionnement et navigation conservés.
