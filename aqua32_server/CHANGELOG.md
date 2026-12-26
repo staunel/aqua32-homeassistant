@@ -1,3 +1,9 @@
+## 0.20.36
+
+- AQS-14 (lot 5) : Aquascaping utilise exclusivement les menus ; onglets et option Apparence correspondante masqués, même avec une ancienne préférence visible.
+- Sous-menus des rampes et de la bibliothèque, tests JBL configurés accessibles depuis le menu Aquatest, vues de travail et liens historiques conservés. Les menus réutilisent les contrôleurs existants sur la page active sans recharger les brouillons ni interrompre les minuteurs.
+- Nettoyage du CSS et du code de déplacement/déduplication des anciens onglets, audit des dépendances et ressources. Aucune suppression de contrat externe, aucune migration, aucune action utilisateur supplémentaire.
+
 ## 0.20.35
 
 - AQS-14 (lot 4) : suppression des doublons de destinations dans les menus Aquascaping, y compris Tableau de bord. Les liens uniques et les vues distinctes restent accessibles.
