@@ -1,3 +1,9 @@
+## 0.20.37
+
+- AQS-14 : correctif de recette Aquascaping sur téléphone. Le menu utilise la hauteur réellement disponible, une seule zone de défilement et remonte les sections ouvertes ; les dernières entrées des Paramètres restent accessibles en portrait et paysage. Les flèches des sous-menus disposent d’une cible tactile de 44 px distincte des liens.
+- Les onglets JBL retrouvent leur présentation antérieure, couleurs de repère et minuteurs, même si les onglets généraux sont désactivés. Aucun autre onglet visible dans Aquascaping ; option Apparence toujours masquée. Menu JBL toujours disponible.
+- Aucun changement des API, de la récupération, des données ou des migrations.
+
 ## 0.20.36
 
 - AQS-14 (lot 5) : Aquascaping utilise exclusivement les menus ; onglets et option Apparence correspondante masqués, même avec une ancienne préférence visible.
