@@ -1,3 +1,7 @@
+## 0.20.48
+
+- AQS-23 : couleurs des bornes indépendantes des avertissements de faisabilité, séparateurs continus, défilement des vues longues, produits et simulation pH/CO₂ côte à côte dans la fiche. Aucune modification du moteur, des données ou des API.
+
 ## 0.20.47
 
 - AQS-23 : titre Préparation et Mélange recommandé à 20 px, avec une seule règle CSS commune ; contrôle de géométrie renforcé. Calculs, API et données inchangés.
