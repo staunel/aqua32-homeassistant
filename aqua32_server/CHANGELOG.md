@@ -1,3 +1,17 @@
+## 0.20.42
+
+- AQS-23 : préparation, mélange et bilan thermique séparés ; température automatique si disponible.
+- Prévisualisation sans écriture, validation explicite du résultat, historique unifié et fenêtres sources/graphiques.
+- Conservation des rapports, des routes historiques, des contrôles et des données sans migration.
+
+## 0.20.41
+
+- AQS-23 : volume exact à renouveler (L) accessible directement sous les pourcentages de Préparation. Contrôle de cohérence associé au champ visible ; priorité au volume exact conservée, pas de modification du moteur de calcul ni migration.
+
+## 0.20.40
+
+- AQS-23 : volumes maximum d’eau du robinet et d’eau osmosée visibles directement dans Préparation ; police et taille harmonisées avec Mélange recommandé, champs alignés et espacés, disposition adaptée aux petits écrans. Aucun changement de calcul, données, API ou migration.
+
 ## 0.20.39
 
 - AQS-22 : plaquettes JBL affichées en miniature sur la page des tests et dans la configuration ; fenêtre d’agrandissement adaptée à la largeur et à la hauteur de l’écran, sans débordement horizontal. Aucun changement des données, des minuteurs ou des API.
