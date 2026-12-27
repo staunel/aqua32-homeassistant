@@ -1,3 +1,8 @@
+## 0.20.49
+
+- AQS-23 : zone de défilement dédiée aux changements d’eau sous Ingress, synthèse des incompatibilités et recalcul automatique sans enregistrement.
+- Maximum pH brut sur 24 h, saisie manuelle et source datée ; logo et description Home Assistant, codes de redémarrage ESP32 11 à 15. Données et migrations conservées.
+
 ## 0.20.48
 
 - AQS-23 : couleurs des bornes indépendantes des avertissements de faisabilité, séparateurs continus, défilement des vues longues, produits et simulation pH/CO₂ côte à côte dans la fiche. Aucune modification du moteur, des données ou des API.

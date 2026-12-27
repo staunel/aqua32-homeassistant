@@ -1,7 +1,7 @@
 name: Aqua32 Server
-version: 0.20.48
+version: 0.20.49
 slug: aqua32_server
-description: Suivi de l'aquarium et import vérifié des analyses dans SQLite
+description: Gestion, surveillance et entretien de l’aquarium.
 arch:
 - aarch64
 - amd64
