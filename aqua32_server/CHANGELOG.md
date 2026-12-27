@@ -1,3 +1,18 @@
+## 0.20.45
+
+- AQS-23 : aligner la cellule Contrôle dans l’historique ; conserver le badge centré, y compris les statuts des calculs enregistrés.
+- Tests de structure et de géométrie renforcés. Calculs et données inchangés, aucune migration.
+
+## 0.20.44
+
+- AQS-23 : titre et contenu de Préparation séparés, sans marge négative, pour conserver champs alignés et absence de débordement.
+- Contrôles de géométrie enrichis et exécution automatique de tous les tests JavaScript. Aucune migration ni modification du calcul.
+
+## 0.20.43
+
+- AQS-23 : corriger la présentation de Préparation selon les maquettes, les aides contextuelles, le bouton Calculer, les couleurs et les sections dépliables.
+- Historique : partager exactement la grille de l’en-tête et des lignes, corriger la largeur sous Aquascaping et réunir les entrées du menu. Les anciens liens et données restent accessibles.
+
 ## 0.20.42
 
 - AQS-23 : préparation, mélange et bilan thermique séparés ; température automatique si disponible.
