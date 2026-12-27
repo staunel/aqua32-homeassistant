@@ -1,3 +1,8 @@
+## 0.20.38
+
+- AQS-22 : report des résultats JBL sans quitter les tests, passage au suivant, campagne de brouillon et accès explicite à la saisie des analyses préremplie.
+- Préservation des valeurs et du profil PO₄, des minuteurs, des saisies existantes et du contrôle utilisateur avant validation. Aucun changement de données, d’API ou de migration.
+
 ## 0.20.37
 
 - AQS-14 : correctif de recette Aquascaping sur téléphone. Le menu utilise la hauteur réellement disponible, une seule zone de défilement et remonte les sections ouvertes ; les dernières entrées des Paramètres restent accessibles en portrait et paysage. Les flèches des sous-menus disposent d’une cible tactile de 44 px distincte des liens.
