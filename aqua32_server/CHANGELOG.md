@@ -1,3 +1,12 @@
+## 0.20.47
+
+- AQS-23 : titre Préparation et Mélange recommandé à 20 px, avec une seule règle CSS commune ; contrôle de géométrie renforcé. Calculs, API et données inchangés.
+
+## 0.20.46
+
+- AQS-23 : présentation compacte de Préparation, bornes modifiées en orange individuellement, % du bac renouvelé et validation alignée.
+- Détails et fiche de mélange : volumes, températures, produits, analyses avant/après, cibles conservées, pH/CO₂, sources et avertissements. Données historiques manquantes explicites ; aucun changement d’API ou migration.
+
 ## 0.20.45
 
 - AQS-23 : aligner la cellule Contrôle dans l’historique ; conserver le badge centré, y compris les statuts des calculs enregistrés.
