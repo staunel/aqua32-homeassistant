@@ -1,3 +1,7 @@
+## 0.20.39
+
+- AQS-22 : plaquettes JBL affichées en miniature sur la page des tests et dans la configuration ; fenêtre d’agrandissement adaptée à la largeur et à la hauteur de l’écran, sans débordement horizontal. Aucun changement des données, des minuteurs ou des API.
+
 ## 0.20.38
 
 - AQS-22 : report des résultats JBL sans quitter les tests, passage au suivant, campagne de brouillon et accès explicite à la saisie des analyses préremplie.
