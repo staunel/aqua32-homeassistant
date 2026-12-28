@@ -1,3 +1,9 @@
+## 0.20.51
+
+- AQS-23 : correction de « Validation de calcul invalide. » lors de la confirmation d’une simulation de changement d’eau. L’API transmet le jeton sans ajouter de stratégie de calcul.
+- Le résultat validé est conservé sans recalcul, consultable dans l’historique ; les confirmations répétées du même jeton ne créent pas de doublon.
+- Aucune migration, aucune modification des analyses, des stocks ou du planning. Après mise à jour, relancer une simulation avant de la valider.
+
 ## 0.20.50
 
 - Saisie manuelle du pH avec virgule ou point, sans déplacement du curseur ; validation des valeurs.
