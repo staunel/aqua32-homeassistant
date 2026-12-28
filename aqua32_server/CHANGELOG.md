@@ -1,3 +1,10 @@
+## 0.20.50
+
+- Saisie manuelle du pH avec virgule ou point, sans déplacement du curseur ; validation des valeurs.
+- Fenêtres contextuelles et tableaux réorganisés selon la largeur disponible, sans défilement horizontal prévu.
+- Dernières analyses : jauges colorées, bornes du bac, marqueur et état textuel ; adaptation mobile.
+- Aucun changement des API, des données ou des migrations.
+
 ## 0.20.49
 
 - AQS-23 : zone de défilement dédiée aux changements d’eau sous Ingress, synthèse des incompatibilités et recalcul automatique sans enregistrement.
