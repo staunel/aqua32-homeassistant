@@ -1,3 +1,9 @@
+## 0.20.52
+
+- AQS-23 : correction de « Rapport introuvable » à la réalisation d’un changement d’eau ; la fiche renvoie la référence SQLite exacte du calcul, y compris pour les rapports déjà enregistrés.
+- Fenêtre de réalisation : volumes lisibles, libellé Commentaire au-dessus, zone de quatre lignes pleine largeur, adaptation sur smartphone et sous Ingress.
+- Le calcul source, les analyses, les volumes, les températures et les produits restent conservés ; aucune migration.
+
 ## 0.20.51
 
 - AQS-23 : correction de « Validation de calcul invalide. » lors de la confirmation d’une simulation de changement d’eau. L’API transmet le jeton sans ajouter de stratégie de calcul.
