@@ -1,3 +1,9 @@
+## 0.20.53
+
+- AQS-23 : repères et curseurs des jauges sur une échelle commune, précision adaptée aux cibles, pH à deux décimales dans les graphiques.
+- Électricité : puissance instantanée, consommation des 24 créneaux horaires affichés (couverture partielle signalée), horaires alignés et infobulles en Wh.
+- Icônes CO₂ communes et commandes alignées ; typographie conservée. Aucune migration ni modification des API.
+
 ## 0.20.52
 
 - AQS-23 : correction de « Rapport introuvable » à la réalisation d’un changement d’eau ; la fiche renvoie la référence SQLite exacte du calcul, y compris pour les rapports déjà enregistrés.
