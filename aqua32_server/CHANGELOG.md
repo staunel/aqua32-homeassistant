@@ -1,3 +1,9 @@
+## 0.20.56
+
+- NH₃ estimé : calcul d’équilibre en eau douce avec convention de mesure, date et durée de validité explicites. Une limite de détection donne une borne, jamais un zéro exact.
+- Nouvelle jauge du tableau de bord, réglages (convention, âge maximal, seuil facultatif) et entités MQTT. Pas de modification du firmware LCD ni de commande matérielle.
+- Réglages persistants SQLite, sans migration des analyses existantes.
+
 ## 0.20.55
 
 - MQTT Discovery : résultat textuel des analyses (limite de détection, non mesuré), identifiants numériques conservés.
