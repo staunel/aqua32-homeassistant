@@ -1,3 +1,11 @@
+## 0.20.59
+
+- Dernières analyses : source de la jauge pH paramétrable dans Apparence, dernière analyse réelle ou sonde instantanée ; préférences locales par navigateur. NH₄ : curseur sur la valeur affichée, borne conservée. NH₃ : affichage direct de sa borne estimée, identifiants MQTT inchangés.
+- Consommation : calculs globaux sur la prise Aquarium, agrégations et coûts avec couverture, source chauffage auxiliaire explicitement sélectionnable indépendamment de Discovery. Données existantes conservées, aucune écriture directe InfluxDB par l’application.
+- Diagnostic pH : lecture à la demande, qualité et historique disponibles, contexte chauffage et événements réels lorsqu’ils existent. Pas de donnée inventée.
+- Chronologie : import manuel des exports LCD schema 1, déduplication locale SQLite, rétention 30 jours configurable (1–90), nouvel audit des requêtes HTTPS sans polling supplémentaire. Aucun changement de fréquence de la surveillance des redémarrages.
+- Recette terrain : export Node-RED installé requis pour la migration réelle, mise à jour du flux après sauvegarde/validation ; tests Home Assistant et observation 48–72 h après déploiement. Aucun changement firmware ni commande matérielle.
+
 ## 0.20.58
 
 - Analyses : restituer 0 sous limite de détection, conserver le qualificatif et la borne réelle. NH₄/NH₃ : seuils paramétrables, états de vigilance/alerte/critique et couleurs, conservation des cibles enregistrées.
