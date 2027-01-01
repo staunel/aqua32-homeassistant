@@ -1,3 +1,9 @@
+## 0.20.58
+
+- Analyses : restituer 0 sous limite de détection, conserver le qualificatif et la borne réelle. NH₄/NH₃ : seuils paramétrables, états de vigilance/alerte/critique et couleurs, conservation des cibles enregistrées.
+- MQTT Discovery : états des équipements et diagnostics réseau/SD sur le topic complémentaire aqua/diagnostics lorsqu’il est disponible ; diagnostics facultatifs, aucun état matériel inventé, aucune commande.
+- Pas de migration destructive ; le firmware compatible et les droits MQTT complémentaires sont requis pour les nouveaux états équipement/SD/Wi-Fi.
+
 ## 0.20.57
 
 - Dernières analyses : libellés distincts NH₄ (test) et NH₃ estimé, reprise des anciens ordres avec NH₃ juste après NH₄. Conservation des autres préférences, des données, des calculs et des identifiants MQTT. Aucune action sur le LCD.
