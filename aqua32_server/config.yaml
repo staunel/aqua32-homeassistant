@@ -1,5 +1,5 @@
 name: Aqua32 Server
-version: 0.20.53
+version: 0.20.54
 slug: aqua32_server
 description: Gestion, surveillance et entretien de l’aquarium.
 arch:
@@ -42,6 +42,12 @@ options:
   esp_certificate_sha256: ''
   esp_journal_password: ''
   lcd_trends_enabled: true
+  ha_discovery_enabled: false
+  ha_discovery_measures: true
+  ha_discovery_electrical: true
+  ha_discovery_analyses: true
+  ha_discovery_equipment: true
+  ha_discovery_diagnostics: false
   report_smtp_host: ''
   report_smtp_port: 587
   report_smtp_implicit_tls: false
@@ -70,6 +76,12 @@ schema:
   esp_certificate_sha256: str
   esp_journal_password: password
   lcd_trends_enabled: bool
+  ha_discovery_enabled: bool
+  ha_discovery_measures: bool
+  ha_discovery_electrical: bool
+  ha_discovery_analyses: bool
+  ha_discovery_equipment: bool
+  ha_discovery_diagnostics: bool
   report_smtp_host: str
   report_smtp_port: port
   report_smtp_implicit_tls: bool

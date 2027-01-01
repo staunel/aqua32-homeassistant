@@ -1,3 +1,9 @@
+## 0.20.54
+
+- Intégration Home Assistant MQTT Discovery native, désactivée par défaut, avec catégories configurables et un appareil Aqua32.
+- Mesures, analyses datées, énergie, état auxiliaire et diagnostics en lecture seule. Détection des mesures périmées, suppression des annonces désactivées et republication après reconnexion.
+- Aucune migration de la base ni modification du pilotage du matériel.
+
 ## 0.20.53
 
 - AQS-23 : repères et curseurs des jauges sur une échelle commune, précision adaptée aux cibles, pH à deux décimales dans les graphiques.
