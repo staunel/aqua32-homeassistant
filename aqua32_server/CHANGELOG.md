@@ -1,3 +1,9 @@
+## 0.20.55
+
+- MQTT Discovery : résultat textuel des analyses (limite de détection, non mesuré), identifiants numériques conservés.
+- Source chauffage Zigbee ou prise auxiliaire configurable ; énergie brute distincte du compteur cumulatif, charge réelle et consommation calculée avec couverture.
+- Consommation des 24 créneaux Aquarium et diagnostics MQTT supplémentaires. Historique chauffage auxiliaire collecté à partir de son activation uniquement ; aucune suppression ni migration destructive.
+
 ## 0.20.54
 
 - Intégration Home Assistant MQTT Discovery native, désactivée par défaut, avec catégories configurables et un appareil Aqua32.

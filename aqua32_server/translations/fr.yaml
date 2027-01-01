@@ -2,5 +2,32 @@ configuration:
   feeder_bench_enabled:
     name: Activer le banc de simulation Aqua32 Feeder
     description: Laisser désactivé sans distributeur. Active la réception MQTT des
-      simulations uniquement. Enregistrer et redémarrer Aqua32 Server pour appliquer
-      la modification.
+      simulations uniquement. Enregistrer et redémarrer Aqua32 Server pour appliquer.
+  ha_discovery_enabled:
+    name: Activer MQTT Discovery Home Assistant
+    description: Crée automatiquement un appareil Aqua32 et ses entités MQTT. Lecture
+      seule. Enregistrer et redémarrer Aqua32 Server pour appliquer.
+  ha_discovery_measures:
+    name: Mesures et tendances
+    description: Température, pH et CO₂ estimé. Enregistrer et redémarrer Aqua32 Server
+      pour appliquer.
+  ha_discovery_electrical:
+    name: Mesures électriques
+    description: Puissance, tension, intensité, énergie brute et consommation calculée.
+      Enregistrer et redémarrer Aqua32 Server pour appliquer.
+  ha_discovery_analyses:
+    name: Analyses de l’eau
+    description: Dernières mesures manuelles et résultats sous limite de détection.
+      Enregistrer et redémarrer Aqua32 Server pour appliquer.
+  ha_discovery_equipment:
+    name: États des équipements
+    description: Relais auxiliaire et charge réelle, sans commande. Enregistrer et
+      redémarrer Aqua32 Server pour appliquer.
+  ha_discovery_diagnostics:
+    name: Diagnostics
+    description: Informations de fonctionnement et compteurs MQTT facultatifs. Enregistrer
+      et redémarrer Aqua32 Server pour appliquer.
+  ha_discovery_heater_source:
+    name: Source des mesures du chauffage
+    description: 'zigbee : ancien compteur Zigbee2MQTT ; auxiliary : prise auxiliaire
+      Aqua32 réservée au chauffage. Enregistrer et redémarrer Aqua32 Server pour appliquer.'
