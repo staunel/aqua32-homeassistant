@@ -1,3 +1,7 @@
+## 0.20.57
+
+- Dernières analyses : libellés distincts NH₄ (test) et NH₃ estimé, reprise des anciens ordres avec NH₃ juste après NH₄. Conservation des autres préférences, des données, des calculs et des identifiants MQTT. Aucune action sur le LCD.
+
 ## 0.20.56
 
 - NH₃ estimé : calcul d’équilibre en eau douce avec convention de mesure, date et durée de validité explicites. Une limite de détection donne une borne, jamais un zéro exact.
