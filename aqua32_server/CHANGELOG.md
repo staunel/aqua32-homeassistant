@@ -1,3 +1,9 @@
+## 0.20.60
+
+- AQS-28 : commandes HA facultatives (désactivées par défaut) pour CLE60/Plants, intensité, retour au programme, et CO₂ (OFF manuel, ON = reprise du programme uniquement si plage active et pH frais au-dessus du seuil bas existant). États réels MQTT non optimistes, résultats d'envoi séparés.
+- LCD compatible ≥0.31.51, option de rafraîchissement CO₂ et accès HTTPS avec TLS vérifié requis. Activer chaque équipement et adapter les ACL MQTT de l'add-on / HA ; aucune commande de la prise énergie globale, du chauffage, de la maintenance ni des consignes de régulation. Aucun changement de programme, aucune migration des données.
+- Commandes reçues non retenues, validation et file bornée, pas de rejeu automatique après échec/reconnexion. La recette matérielle doit confirmer le comportement réel avant activation en production.
+
 ## 0.20.59
 
 - Dernières analyses : source de la jauge pH paramétrable dans Apparence, dernière analyse réelle ou sonde instantanée ; préférences locales par navigateur. NH₄ : curseur sur la valeur affichée, borne conservée. NH₃ : affichage direct de sa borne estimée, identifiants MQTT inchangés.

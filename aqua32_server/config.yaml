@@ -1,5 +1,5 @@
 name: Aqua32 Server
-version: 0.20.59
+version: 0.20.60
 slug: aqua32_server
 description: Gestion, surveillance et entretien de l’aquarium.
 arch:
@@ -49,6 +49,9 @@ options:
   ha_discovery_equipment: true
   ha_discovery_diagnostics: false
   ha_discovery_heater_source: zigbee
+  ha_control_cle60: false
+  ha_control_plants: false
+  ha_control_co2: false
   report_smtp_host: ''
   report_smtp_port: 587
   report_smtp_implicit_tls: false
@@ -84,6 +87,9 @@ schema:
   ha_discovery_equipment: bool
   ha_discovery_diagnostics: bool
   ha_discovery_heater_source: list(zigbee|auxiliary)
+  ha_control_cle60: bool
+  ha_control_plants: bool
+  ha_control_co2: bool
   report_smtp_host: str
   report_smtp_port: port
   report_smtp_implicit_tls: bool

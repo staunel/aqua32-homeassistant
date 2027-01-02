@@ -5,8 +5,9 @@ configuration:
       simulations uniquement. Enregistrer et redémarrer Aqua32 Server pour appliquer.
   ha_discovery_enabled:
     name: Activer MQTT Discovery Home Assistant
-    description: Crée automatiquement un appareil Aqua32 et ses entités MQTT. Lecture
-      seule. Enregistrer et redémarrer Aqua32 Server pour appliquer.
+    description: Crée automatiquement un appareil Aqua32 et ses entités MQTT. Les
+      commandes éventuelles nécessitent une activation séparée. Enregistrer et redémarrer
+      Aqua32 Server pour appliquer.
   ha_discovery_measures:
     name: Mesures et tendances
     description: Température, pH et CO₂ estimé. Enregistrer et redémarrer Aqua32 Server
@@ -21,8 +22,8 @@ configuration:
       Enregistrer et redémarrer Aqua32 Server pour appliquer.
   ha_discovery_equipment:
     name: États des équipements
-    description: Relais auxiliaire et charge réelle, sans commande. Enregistrer et
-      redémarrer Aqua32 Server pour appliquer.
+    description: États confirmés des équipements. Les éventuelles commandes nécessitent
+      une activation séparée. Enregistrer et redémarrer Aqua32 Server pour appliquer.
   ha_discovery_diagnostics:
     name: Diagnostics
     description: Informations de fonctionnement et compteurs MQTT facultatifs. Enregistrer
@@ -31,3 +32,18 @@ configuration:
     name: Source des mesures du chauffage
     description: 'zigbee : ancien compteur Zigbee2MQTT ; auxiliary : prise auxiliaire
       Aqua32 réservée au chauffage. Enregistrer et redémarrer Aqua32 Server pour appliquer.'
+  ha_control_cle60:
+    name: Autoriser le pilotage CLE60 depuis Home Assistant
+    description: Désactivé par défaut. Marche, arrêt, intensité et retour au programme
+      de la rampe principale. Nécessite MQTT Discovery, les états confirmés et HTTPS
+      LCD vérifié. Enregistrer et redémarrer Aqua32 Server pour appliquer.
+  ha_control_plants:
+    name: Autoriser le pilotage Plants depuis Home Assistant
+    description: Désactivé par défaut. Marche, arrêt, intensité et retour au programme
+      de la rampe auxiliaire. Nécessite MQTT Discovery, les états confirmés et HTTPS
+      LCD vérifié. Enregistrer et redémarrer Aqua32 Server pour appliquer.
+  ha_control_co2:
+    name: Autoriser le pilotage CO₂ depuis Home Assistant
+    description: Désactivé par défaut. Arrêt manuel ; marche limitée au retour au
+      programme autorisé avec garde-fou pH. Nécessite MQTT Discovery, le rafraîchissement
+      CO₂ du LCD et HTTPS vérifié. Enregistrer et redémarrer Aqua32 Server pour appliquer.
