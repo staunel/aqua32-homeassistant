@@ -1,3 +1,9 @@
+## 0.20.61
+
+- AQS-29 : correction de « Mesure périmée » sous la température. L’âge de la mesure MQTT en secondes et celui de la puissance auxiliaire en millisecondes ne s’écrasent plus, y compris si l’âge électrique est absent, inconnu ou expiré.
+- Les délais de fraîcheur existants, les mesures réellement périmées, la disponibilité MQTT et les états électriques restent indépendants. Tests de non-régression sur le snapshot, /api/status et MQTT Discovery.
+- Mettre à jour uniquement Aqua32-server. Aucune migration, modification des réglages, commande physique ou mise à jour firmware requise.
+
 ## 0.20.60
 
 - AQS-28 : commandes HA facultatives (désactivées par défaut) pour CLE60/Plants, intensité, retour au programme, et CO₂ (OFF manuel, ON = reprise du programme uniquement si plage active et pH frais au-dessus du seuil bas existant). États réels MQTT non optimistes, résultats d'envoi séparés.
